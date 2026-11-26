@@ -647,6 +647,18 @@
       "minimo": 1,
       "observacao": "",
       "atualizado_em": "12/11/2026 18:55"
+    },
+    {
+      "id": "20261126151403951814",
+      "nome": "CHIP EM BRANCO",
+      "unidade": "Unidade",
+      "unidade_estoque": "Unidade",
+      "unidade_minimo": "Unidade",
+      "quantidade_por_embalagem": 1,
+      "quantidade": 1,
+      "minimo": 1,
+      "observacao": "",
+      "atualizado_em": "26/11/2026 15:14"
     }
   ]
 }
