@@ -680,9 +680,9 @@
       "unidade_minimo": "Unidade",
       "quantidade_por_embalagem": 1,
       "quantidade": 0,
-      "minimo": 0,
+      "minimo": 1,
       "observacao": "",
-      "atualizado_em": "28/12/2026 15:09"
+      "atualizado_em": "28/12/2026 15:10"
     }
   ]
 }
