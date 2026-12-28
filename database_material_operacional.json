@@ -671,6 +671,18 @@
       "minimo": 1,
       "observacao": "",
       "atualizado_em": "21/12/2026 20:13"
+    },
+    {
+      "id": "20261228150908406082",
+      "nome": "EXPEDIÇÃO: CARTUCHO DE TONER CE255X 55X 3015 521 500 252 COMPATÍVEL 12K PRETO",
+      "unidade": "Unidade",
+      "unidade_estoque": "Unidade",
+      "unidade_minimo": "Unidade",
+      "quantidade_por_embalagem": 1,
+      "quantidade": 0,
+      "minimo": 0,
+      "observacao": "",
+      "atualizado_em": "28/12/2026 15:09"
     }
   ]
 }
